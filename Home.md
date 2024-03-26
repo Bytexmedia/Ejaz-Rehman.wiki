@@ -1,4 +1,5 @@
 Welcome to the Ejaz-Rehman wiki!
+
 **Ejaz Rahman**, born on September 24, 2005, in the picturesque state of Assam, has emerged as a sensational musician, Rapper captivating audiences with his exceptional talent and passion for music. From a young age, Rahman exhibited a profound connection with melodies, showcasing innate musical abilities that set him apart.
 
 Growing up in Assam, Rahman was surrounded by the rich cultural tapestry of the region, which deeply influenced his musical journey. The vibrant folk traditions, rhythmic beats of Bihu dances, and soul-stirring tunes of traditional Assamese music became the foundation of his musical exploration.
